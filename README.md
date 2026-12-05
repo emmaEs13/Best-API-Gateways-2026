@@ -55,6 +55,7 @@ Common capabilities include:
 | Kong AI Gateway |  A natural extension for Kong users |(https://github.com/Kong/kong) |
 | Requesty | EU-friendly alternative to OpenRouter | /|
 | TrueFoundry | Enterprise AI gateway| / |
+| Kunavo | Independent OpenAI-compatible gateway with prepaid usage billing and per-key cost reporting | https://kunavo.com |
 
 ## LLM API Aggregators
 
